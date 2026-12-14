@@ -1,0 +1,1 @@
+{"uuid": "439a0906-907f-4cc8-9008-b17f4b7d5f81", "children": ["50486d1c-fd79-416a-bc66-b7314e560f74"], "befores": [{"name": "browser_name", "status": "passed", "start": 1796210781463, "stop": 1796210781463}], "afters": [{"name": "browser_name::<lambda>", "start": 1796210792841}], "start": 1796210781463, "stop": 1796210792841}

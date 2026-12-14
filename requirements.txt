@@ -1,0 +1,10 @@
+playwright
+pytest
+pytest-playwright
+allure-pytest
+pytest-html
+openpyxl
+python-dotenv
+x-dist
+
+# pip install -r requirements.txt
