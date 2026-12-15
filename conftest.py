@@ -20,5 +20,5 @@ def pytest_runtest_makereport(item):
                 attachment_type=allure.attachment_type.PNG
             )
 
-def amazonClose(page):
-    page.close()
+# def amazonClose(page):
+#     page.close()
