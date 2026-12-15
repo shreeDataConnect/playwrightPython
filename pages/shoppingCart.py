@@ -43,3 +43,7 @@ class ShoppingCartPage:
     @allure.step("Verify the shopping cart is displayed")
     def verify_cart_is_displayed(self) -> None:
         expect(self.cart_heading).to_be_visible()
+
+    @allure.step("Verify the shopping cart is displayed")
+    def verify_cartlogo_is_displayed(self) -> None:
+            expect(self.cart_heading).to_be_visible()
