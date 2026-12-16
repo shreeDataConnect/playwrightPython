@@ -9,7 +9,7 @@ class Auth:
         self.incPwdErrText=page.get_by_text("Your password is incorrect")
 
     @allure.step("enterEmail")
-    def enterEmail(self,emailId):
+    def enterEmail(self,emailId: str):
         self.emailTextBox.fill(emailId)
 
     @allure.step("clickContinue")
@@ -17,7 +17,7 @@ class Auth:
         self.continueBtn.click()
         
     @allure.step("fillPassword")
-    def enterPassword(self,pwd):
+    def enterPassword(self,pwd: str):
         self.pwdTextBox.fill(pwd)
 
     @allure.step("clickSignIn")
