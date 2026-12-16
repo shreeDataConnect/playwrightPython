@@ -7,7 +7,7 @@ on:
       - main
   workflow_dispatch:
   schedule:
-    - cron: '5 3 * * *' # minute hour day month day-of-week (every minute) UTC
+    - cron: '10 3 * * *' # minute hour day month day-of-week (every minute) UTC
 jobs:
   build:
     runs-on: ubuntu-latest
